@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Powered Enterprise Infra OS",
+  "description": "An AI-powered OS to manage Enterprise IT Infrastructure without human intervention.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
